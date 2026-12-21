@@ -1,0 +1,6 @@
+interface:
+  display_name: "算法题思路引导"
+  short_description: "通过题目链接进行苏格拉底式算法推导"
+  default_prompt: "使用 $algorithmic-guided-coach，根据我提供的题目链接引导我独立推导解法。"
+policy:
+  allow_implicit_invocation: true
