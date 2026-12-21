@@ -18,6 +18,7 @@ while IFS= read -r name; do
     echo "Missing skills/$name/SKILL.md" >&2
     exit 1
   fi
-  git archive --format=zip --output="dist/$name.zip" HEAD:skills -- "$name"
+  # HEAD:skills excludes the repository's top-level .gitattributes.
+  git -c core.autocrlf=false archive --format=zip --output="dist/$name.zip" HEAD:skills -- "$name"
   echo "Created dist/$name.zip"
 done <<< "$skills"
