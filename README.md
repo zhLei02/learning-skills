@@ -4,17 +4,17 @@
 
 | Skill | 用途 | Release 附件 |
 | --- | --- | --- |
-| [算法题思路引导](skills/algorithmic-guided-coach/) | 从题目链接开始，逐步推导解法、分析复杂度并检查代码 | `algorithmic-guided-coach.zip` |
+| [算法题思路引导](skills/algorithmic-guided-coach/) | 从题目链接开始，逐步推导解法、分析复杂度并检查代码 | [下载 ZIP](https://github.com/zhLei02/learning-skills/releases/latest/download/algorithmic-guided-coach.zip) |
 
 ## 安装一个 Skill
 
-**通过 Codex 安装**　打开上表中的 Skill 目录，复制该目录的 GitHub 地址，在 Codex 中发送以下请求，替换尖括号里的内容。
+**通过 Codex 安装**　在 Codex 中发送以下请求即可安装算法题思路引导。
 
 ```text
-使用 $skill-installer 安装 <Skill 目录的 GitHub 地址>
+使用 $skill-installer 安装 https://github.com/zhLei02/learning-skills/tree/main/skills/algorithmic-guided-coach
 ```
 
-**通过 ZIP 安装**　在仓库的 **Releases** 中打开最新版本，从 **Assets** 下载上表列出的 ZIP。将压缩包里的整个 Skill 文件夹放到个人目录 `~/.agents/skills/`，或放到目标项目的 `.agents/skills/`。Windows 的个人目录是 `%USERPROFILE%\.agents\skills\`。
+**通过 ZIP 安装**　点击上表中的「下载 ZIP」，将压缩包里的整个 Skill 文件夹放到个人目录 `~/.agents/skills/`，或放到目标项目的 `.agents/skills/`。Windows 的个人目录是 `%USERPROFILE%\.agents\skills\`。
 
 确认解压后只有一层同名目录。
 
